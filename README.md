@@ -1,18 +1,40 @@
-# About Me:
-I'm passionate about building impactful technology and constantly improving my skills in software development, problem-solving, and system design.<br>Currently focused on mastering Full Stack Development, Data Structures & Algorithms, and Computer Science fundamentals.
+<img src="./assets/horizon.png" width="100%" alt="Prashlesh Pratap Singh — Software engineering and applied ML" />
 
+I'm **Prashlesh**, a computer science student at **Woxsen University** (Class of 2028). I've built storefronts and real-time raffle systems for clients. Lately I've been working on a question that keeps coming up in my AI projects — **how do you know when a model gets it wrong?**
 
-##  Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prashlesh_8055) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/prashlesh/?skipRedirect=true) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/_prashlesh) 
+I'm looking for a **remote software engineering internship**. [Connect on LinkedIn ↗](https://www.linkedin.com/in/prashlesh/)
 
-#  Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-#  GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PrashleshPratapSingh&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PrashleshPratapSingh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PrashleshPratapSingh&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Selected projects
+
+### [LLM Guardian ↗](https://github.com/PrashleshPratapSingh/LLM_Guardian_V2-/tree/feat/explainable-evaluation)
+
+A prompt injection detector that shows how pattern matching, semantic similarity and a classifier each influence the decision to allow, review or block a prompt.
+
+The classifier got **98 of 110** test prompts right, but all 12 mistakes were missed attacks. That's why I track attack recall alongside accuracy. [Read the evaluation](https://github.com/PrashleshPratapSingh/LLM_Guardian_V2-/tree/feat/explainable-evaluation#classifier-evaluation).
+
+`Python`  `scikit-learn`  `ChromaDB`  `Streamlit`
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**Fathom**](https://github.com/PrashleshPratapSingh/Fathom) | Maps an AI agent's steps so you can replay one branch without disturbing the others. | FastAPI, PostgreSQL, React |
+| [**Vecopt**](https://github.com/PrashleshPratapSingh/Vecopt) | Checks whether AI-generated optimizations preserve the original pandas output before measuring speed. | Python, pandas, Polars |
+
+## Open source
+
+**OpenSSF · CVE Binary Tool**<br>
+Added version detection for [aria2](https://github.com/ossf/cve-bin-tool/pull/6468), [LibreSSL](https://github.com/ossf/cve-bin-tool/pull/6454), [libavif](https://github.com/ossf/cve-bin-tool/pull/6403) and [Xvid](https://github.com/ossf/cve-bin-tool/pull/6385) so the scanner can match installed software to known vulnerabilities.
+
+**Django REST framework**<br>
+[Corrected the bulk update example](https://github.com/encode/django-rest-framework/pull/10166) to show how a single request can update existing records and create new ones without IDs.
+
+## Hackathon wins
+
+**WoxHack 2026  ·  First place**<br>
+Our team tested [RitzRL-SQD](https://github.com/AdarshJ173/ritzrl-sqd) against exact quantum chemistry calculations at 14 nitrogen bond lengths.
+
+**Technoverse 2026  ·  First place**<br>
+Our project [LastAsk](https://github.com/AdarshJ173/lastask) matched the full model's decisions on MovieLens 1M after asking just **2.81 of 16 questions** on average.
 
 ---
-[![](https://komarev.com/ghpvc/?username=PrashleshPratapSingh&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/prashlesh/)  ·  [X](https://x.com/_prashlesh)  ·  [Instagram](https://instagram.com/prashlesh_8055)
