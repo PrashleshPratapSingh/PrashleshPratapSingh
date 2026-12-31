@@ -4,9 +4,17 @@
 
 **Hey, I'm Prashlesh.** I started freelancing in 2024, the same year I started computer science at Woxsen University. One of my jobs was building a raffle system for product drops. People could enter in real time, and the store could pick a winner.
 
+### Selected engineering work
+
+- **[Most Valuable · Next.js and TypeScript](https://github.com/PrashleshPratapSingh/most-valuable/commit/87c953ff6f6d703518b0fa07d0582eece998cb18)** — A shopper buying a shirt could get a “No active raffle” error. I followed the selected size and colour from the cart to checkout, corrected how direct purchases were classified and separated Stripe errors from order storage errors.
+- **[Fathom · Python and PostgreSQL](https://github.com/PrashleshPratapSingh/Fathom/commit/24cbff5f93fcec57a406af1a7d4336a6427921fd)** — I built the trace ingestion API, schema and Python SDK for our team. Each step records its parent so a developer can follow an agent’s nested calls.
+- **[OpenSSF · four merged changes](https://github.com/ossf/cve-bin-tool/pulls?q=is%3Apr+is%3Amerged+author%3APrashleshPratapSingh)** and **[Django REST framework · merged documentation fix](https://github.com/encode/django-rest-framework/pull/10166)**
+
+### Applied machine learning
+
 These days I'm fascinated by a different kind of pick. **How soon can you tell which movie to recommend?**
 
-### Try the problem my team took to Technoverse
+#### Try the problem my team took to Technoverse
 
 Imagine I'm picking a movie for you tonight. I can ask about five films you've seen. Each like adds points, each dislike subtracts them. If the score finishes above zero, I'll recommend tonight's pick.
 
